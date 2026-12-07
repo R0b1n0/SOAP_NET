@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: -2480343968070746749}
   - component: {fileID: -406058894958439924}
   - component: {fileID: 7715097215765783340}
+  - component: {fileID: 1619953769395191850}
   m_Layer: 0
   m_Name: ECSPlayer
   m_TagString: Untagged
@@ -263,3 +264,33 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: -2480343968070746749}
   _networkObjectCache: {fileID: 0}
   grenade: {fileID: 5276250647659241805, guid: d4ea4b4cc86cb6345aa7eb5cb2f9fd5c, type: 3}
+--- !u!114 &1619953769395191850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3118956787568593261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
+  m_Actions: {fileID: -944628639613478452, guid: e71b0edc181b5c74d82ae2edf4b0716b, type: 3}
+  m_NotificationBehavior: 3
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents: []
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: Test
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}

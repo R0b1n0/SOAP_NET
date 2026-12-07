@@ -11,24 +11,29 @@ public class PlayerInputsSystem : ECS.System
                 comps.TryGetComponent(out NetObjectComp netObj) &&
                 netObj.netObject.IsOwner)
             {
-                comp.direction = Vector2.zero;
+                PlayerInput frameInput = new PlayerInput();
+
+                frameInput.dt = dt;
+
                 //Save inputs in the component
                 if (Input.GetKey(KeyCode.UpArrow))
                 {
-                    comp.direction.y = 1;
+                    frameInput.direction.y = 1;
                 }
                 if (Input.GetKey(KeyCode.DownArrow))
                 {
-                    comp.direction.y = -1;
+                    frameInput.direction.y = -1;
                 }
                 if (Input.GetKey(KeyCode.LeftArrow))
                 {
-                    comp.direction.x = -1;
+                    frameInput.direction.x = -1;
                 }
                 if (Input.GetKey(KeyCode.RightArrow))
                 {
-                    comp.direction.x = 1;
+                    frameInput.direction.x = 1;
                 }
+
+                comp.AddToFrameBuffer(frameInput);
             }
         });
     }

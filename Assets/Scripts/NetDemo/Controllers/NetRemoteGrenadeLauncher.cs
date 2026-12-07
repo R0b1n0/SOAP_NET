@@ -27,7 +27,7 @@ public class NetRemoteGrenadeLauncher : NetworkBehaviour
     }
 
     [ServerRpc]
-    private void SpawnRemoteNade()  
+    private void SpawnRemoteNade()
     {
         if (spawnCount == 0)
         {

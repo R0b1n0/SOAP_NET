@@ -1,8 +1,8 @@
 ﻿namespace ECS
 {
-    public abstract class NeySystem : ECS.System
+    public abstract class NetSystem : ECS.System
     {
-        public NeySystem()
+        public NetSystem()
         {
             NetWorld.OnTickAction += OnTick;
             NetWorld.OnPostTickAction += OnPostTick;

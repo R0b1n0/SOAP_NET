@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "Main",
+    "maps": [
+        {
+            "name": "Test",
+            "id": "12f6b030-bd4d-4b5d-9fa7-41fa8260a63b",
+            "actions": [
+                {
+                    "name": "Interact",
+                    "type": "Button",
+                    "id": "aae5a5f5-49fa-498f-a3d8-b3522883edbb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c9d18113-5c33-44f1-a965-0b0dd93a01b2",
+                    "path": "<Gamepad>/buttonEast",
+                    "interactions": "Press,Hold",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

@@ -9,7 +9,8 @@ namespace ECS
 
         public void AddController(ECS.System ctrl)
         {
-            controllers.TryAdd(ctrl.GetType(), ctrl);
+            if (!controllers.ContainsKey(ctrl.GetType())) 
+                controllers.Add(ctrl.GetType(), ctrl);
         }
         public void RemoveController<T>() where T : ECS.System
         {

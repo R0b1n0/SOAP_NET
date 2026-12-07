@@ -1,10 +1,10 @@
 using FishNet.Object;
 using UnityEngine;
 
-public class Client : NetworkBehaviour
+public class Connection : NetworkBehaviour
 {
-    public static Client localClient;
-    public static Client server;
+    public static Connection localClient;
+    public static Connection server;
     public static bool IsServer { get { return server != null; } }
     public static bool IsServerOnly { get { return server != null && localClient == null; } }
     public static bool IsClientOnly { get { return localClient != null && server == null; } }
